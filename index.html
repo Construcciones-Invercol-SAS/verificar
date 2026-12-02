@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Carné no encontrado · Construcciones Invercol S.A.S.</title>
+<style>
+:root{--azul:#1B365D;--nar:#E9801B;--gris:#5E5E69;--fondo:#F2F4F7;--ok:#1E8E4E;--mal:#C62828;--borde:#E1E5EC}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--gris);
+  min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:24px 16px}
+.tarjeta{width:100%;max-width:420px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(57,55,109,.12)}
+.cab{background:#fff;padding:22px 20px 14px;text-align:center;border-bottom:4px solid var(--nar)}
+.cab img{width:170px;height:auto}
+.estado{display:flex;align-items:center;gap:12px;padding:16px 20px;color:#fff;font-weight:700;font-size:1.15rem}
+.estado svg{flex:none;width:34px;height:34px}
+.estado small{display:block;font-weight:400;font-size:.85rem;opacity:.92}
+.ok{background:var(--ok)}.mal{background:var(--mal)}
+.cuerpo{padding:20px;text-align:center}
+h1{color:var(--azul);font-size:1.45rem;margin:4px 0 10px;line-height:1.25}
+.cargo{display:inline-block;background:var(--nar);color:#fff;font-weight:600;font-size:.85rem;padding:5px 14px;border-radius:99px;text-transform:uppercase;letter-spacing:.02em}
+dl{margin:18px 0 0;text-align:left;border-top:1px solid var(--borde)}
+dl div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--borde);font-size:.92rem}
+dt{color:var(--gris)}dd{margin:0;color:var(--azul);font-weight:600;text-align:right}
+.pie{background:var(--azul);color:#D3DAE6;text-align:center;padding:14px 20px;font-size:.8rem;line-height:1.5}
+.pie b{color:#fff;letter-spacing:.03em}
+.nota{max-width:420px;font-size:.78rem;text-align:center;margin-top:14px;line-height:1.5}
+</style></head>
+<body>
+<main class="tarjeta">
+<div class="cab"><img src="logo.png" alt="Invercol Construcciones"></div>
+<div class="estado mal"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg><div>Carné no encontrado<small>Este código no corresponde a ningún carné emitido.</small></div></div>
+<div class="cuerpo"><p>El enlace o código QR escaneado no está registrado por Construcciones Invercol S.A.S.
+Verifique que escaneó el código impreso en el carné. Si el problema continúa, el carné no debe considerarse válido.</p></div>
+<div class="pie"><b>CONSTRUCCIONES INVERCOL S.A.S.</b><br>NIT 901.972.917-7<br>Certificación de autenticidad de carnés</div>
+</main>
+<p class="nota">Esta página es emitida por Construcciones Invercol S.A.S. Si los datos no coinciden con el carné que tiene en la mano, no lo acepte como válido.</p>
+
+<script>
+(function(){
+  var f = new Date();
+  var t = f.toLocaleString('es-CO',{timeZone:'America/Bogota',day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit'});
+  var el = document.getElementById('consulta'); if (el) el.textContent = t;
+  var hasta = document.body.getAttribute('data-hasta');
+  if (hasta && document.body.getAttribute('data-estado') === 'vigente') {
+    var hoy = f.toLocaleDateString('en-CA',{timeZone:'America/Bogota'});
+    if (hoy > hasta) {
+      var e = document.getElementById('estado');
+      e.className = 'estado mal';
+      e.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="m8.5 8.5 7 7m0-7-7 7"/></svg><div>Carné vencido<small>Su vigencia terminó. No identifica a un colaborador activo.</small></div>';
+      document.getElementById('dd-estado').textContent = 'Vencido';
+    }
+  }
+})();
+</script>
+
+</body></html>

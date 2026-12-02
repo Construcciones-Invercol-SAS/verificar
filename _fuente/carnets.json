@@ -1,0 +1,14 @@
+{
+  "_ayuda": "Registro de carnés verificables. Para agregar uno: 'python3 _fuente/generar.py --nuevo-codigo' da el código; copia un bloque y cambia los datos; luego corre 'python3 _fuente/generar.py' y sube los cambios. Para anular un carné pon \"estado\": \"revocado\". 'vigente_hasta' (AAAA-MM-DD) es opcional: pasada esa fecha la página lo muestra como vencido. NO poner foto, cédula, RH, dirección ni teléfono.",
+  "carnets": [
+    {
+      "codigo": "t8ckkq2kea",
+      "nombre": "Helen Saray Cárdenas Alarcón",
+      "cargo": "Residente de interventoría",
+      "proyecto": "Interventoría Alborada Real 2 (Zipaquirá)",
+      "estado": "vigente",
+      "emitido": "2026-12-02",
+      "vigente_hasta": null
+    }
+  ]
+}
