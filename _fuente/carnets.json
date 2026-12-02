@@ -7,7 +7,7 @@
       "cargo": "Residente de interventoría",
       "proyecto": "Interventoría Alborada Real 2 (Zipaquirá)",
       "estado": "vigente",
-      "emitido": "2026-12-02",
+      "emitido": "2026-12-01",
       "vigente_hasta": null
     },
     {
@@ -16,7 +16,7 @@
       "cargo": "Director Técnico",
       "proyecto": "Dirección técnica (todos los proyectos)",
       "estado": "vigente",
-      "emitido": "2026-12-02",
+      "emitido": "2026-12-01",
       "vigente_hasta": null
     },
     {
@@ -25,7 +25,7 @@
       "cargo": "Director General",
       "proyecto": "Dirección general (todos los proyectos)",
       "estado": "vigente",
-      "emitido": "2026-12-02",
+      "emitido": "2026-12-01",
       "vigente_hasta": null
     }
   ]
