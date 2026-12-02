@@ -18,6 +18,15 @@
       "estado": "vigente",
       "emitido": "2026-12-02",
       "vigente_hasta": null
+    },
+    {
+      "codigo": "gr4sdkwrye",
+      "nombre": "Hernan Guillermo Reyes Sierra",
+      "cargo": "Director General",
+      "proyecto": "Dirección general (todos los proyectos)",
+      "estado": "vigente",
+      "emitido": "2026-12-02",
+      "vigente_hasta": null
     }
   ]
 }
