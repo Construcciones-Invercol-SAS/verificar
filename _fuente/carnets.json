@@ -9,6 +9,15 @@
       "estado": "vigente",
       "emitido": "2026-12-02",
       "vigente_hasta": null
+    },
+    {
+      "codigo": "nngy9yjbn5",
+      "nombre": "Jonny Armando Sánchez Sierra",
+      "cargo": "Director Técnico",
+      "proyecto": "Dirección técnica (todos los proyectos)",
+      "estado": "vigente",
+      "emitido": "2026-12-02",
+      "vigente_hasta": null
     }
   ]
 }
