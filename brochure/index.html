@@ -156,13 +156,6 @@ body.lb-open #deck{overflow:hidden}
 body.lb-open #nav,body.lb-open #dots{visibility:hidden}
 @media (max-width:900px){#lb .pic{height:min(40dvh,360px)}}
 
-.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(10px,2.2vh,20px)}
-.chips li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:clamp(12.5px,.5vw + .7vh,15px);font-weight:600;color:#fff}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.btn.alt{background:transparent;color:#fff;border:2px solid #fff}
-.final h2{max-width:20ch}.final .kicker{color:#C9D1DC}
-@media (max-width:900px){.cta .alt{display:none}}
-@media (max-height:720px){.chips{display:none}}
 /* Navegación */
 #nav{position:fixed;right:clamp(12px,2vw,28px);bottom:clamp(12px,2.4vh,26px);z-index:20;display:flex;align-items:center;gap:10px;background:rgba(18,37,64,.88);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 6px 5px 16px;color:#fff;font-size:13px;font-weight:600}
 #nav button{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--azul);font-size:20px;font-weight:800;cursor:pointer;line-height:1}
@@ -313,17 +306,16 @@ body.lb-open #nav,body.lb-open #dots{visibility:hidden}
   <div class="s8">
     <div>
       <span class="logo-box rv"><img src="img/logo.png" alt="INVERCOL Construcciones"></span>
-      <p class="kicker rv" style="--d:1;margin-top:clamp(12px,2.6vh,24px)">Hablemos de tu obra</p>
-      <h2 class="rv" style="--d:2">Tu obra, con un solo equipo de principio a fin.</h2>
-      <ul class="chips rv" style="--d:3"><li>Supervisor en campo cada día</li><li>Informe diario con fotos</li><li>Entrega con acta</li></ul>
-      <ul class="contacto rv" style="--d:4">
+      <h2 class="rv" style="--d:1;margin-top:clamp(12px,3vh,28px)">Agenda una visita a obra.</h2>
+      <p class="lead rv" style="--d:2">Cuéntanos qué quieres construir. Te visitamos, revisamos el alcance y te entregamos una propuesta clara.</p>
+      <ul class="contacto rv" style="--d:3">
         <li><b>Teléfono</b> <a href="tel:+573112113488">311 211 3488</a></li>
-        <li><b>Correo</b> <a href="mailto:admoninvercol@gmail.com">admoninvercol@gmail.com</a></li>
+        <li><b>Correo</b> <a href="mailto:admoninvercol@gmail.com">admoninvercol@gmail.com</a> · <a href="mailto:dtinvercol@gmail.com">dtinvercol@gmail.com</a></li>
         <li><b>Dirección</b> Calle 23 #12-16, piso 2, Cajicá, Cundinamarca</li>
       </ul>
-      <div class="cta rv" style="--d:5"><a class="btn" href="tel:+573112113488">Agenda una visita a obra</a><a class="btn alt" href="mailto:admoninvercol@gmail.com?subject=Visita%20a%20obra">Escríbenos</a></div>
+      <a class="btn rv" style="--d:4" href="mailto:admoninvercol@gmail.com?subject=Visita%20a%20obra">Escríbenos</a>
     </div>
-    <div class="qr rv" style="--d:4"><img src="img/qr.png" alt="Código QR al brochure web de Invercol"><p>Escanea y comparte este brochure</p></div>
+    <div class="qr rv" style="--d:3"><img src="img/qr.png" alt="Código QR al brochure web de Invercol"><p>Escanea y comparte este brochure</p></div>
   </div>
   <p class="nit">Construcciones Invercol S.A.S. · NIT 901.972.917-7</p>
 </section>
