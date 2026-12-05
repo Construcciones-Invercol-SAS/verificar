@@ -121,6 +121,14 @@ h2::after{content:"";display:block;width:60px;height:4px;background:var(--naranj
 
 /* 8 Cierre */
 .final{background:var(--azul);color:#fff}
+.skyline{position:absolute;left:0;right:0;bottom:0;width:100%;height:24%;z-index:0;pointer-events:none}
+.final .s8,.final .nit{position:relative;z-index:1}.final .nit{position:absolute}
+.final .kicker{color:#C9D1DC}
+.final h2{font-size:clamp(28px,4.2vw + 1vh,60px);max-width:14ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff}
+.contacto li{display:flex;align-items:center;gap:14px}
+.contacto li svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--naranja);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .final h2{color:#fff}.final .lead{color:#E6EAF0}
 .s8{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,4vw,56px);align-items:center;flex:1;min-height:0}
 .contacto{list-style:none;margin:clamp(10px,2.4vh,26px) 0 clamp(12px,2.6vh,28px);font-size:clamp(14px,.6vw + .8vh,17px)}
@@ -197,7 +205,7 @@ body.lb-open #nav,body.lb-open #dots{visibility:hidden}
 }
 @media (min-width:901px) and (min-height:780px){.svc-d{display:block}.obra .res{display:block}}
 @media (max-width:900px) and (min-height:760px){.svc-ex{display:block}.obra .res{display:block}}
-@media (max-width:900px){.qr{display:none}.nit{padding-right:110px}}
+@media (max-width:900px){.qr{display:none}.nit{padding-right:110px}.final h2{max-width:none}.cta .alt{display:none}.skyline{height:22%}}
 @media (max-width:480px){
  #nav span{display:none}#nav{padding:5px}
  .stats{gap:8px}.stat b{font-size:clamp(19px,6vw,26px)}
@@ -303,19 +311,21 @@ body.lb-open #nav,body.lb-open #dots{visibility:hidden}
 
 <!-- 7. Cierre -->
 <section class="slide final" id="contacto" aria-label="Contacto">
+  <svg class="skyline" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="none" stroke="rgba(255,255,255,.14)" stroke-width="2"><path d="M0 250 H1200"/><path d="M80 250 V150 H170 V250 M100 175 H150 M100 200 H150 M100 225 H150"/><path d="M230 250 V70 H340 V250 M255 100 H315 M255 130 H315 M255 160 H315 M255 190 H315 M255 220 H315"/><path d="M400 250 V130 L450 110 H520 V250"/><path d="M820 250 V120 H930 V250 M845 150 H905 M845 180 H905 M845 210 H905"/><path d="M990 250 V60 L1040 40 H1110 V250 M1015 90 H1085 M1015 125 H1085 M1015 160 H1085 M1015 195 H1085"/></g><g stroke="#E9801B" stroke-width="3" fill="none" opacity=".75"><path d="M650 250 V30 M670 250 V30 M650 30 H760 M640 50 H700"/></g></svg>
   <div class="s8">
     <div>
       <span class="logo-box rv"><img src="img/logo.png" alt="INVERCOL Construcciones"></span>
-      <h2 class="rv" style="--d:1;margin-top:clamp(12px,3vh,28px)">Agenda una visita a obra.</h2>
-      <p class="lead rv" style="--d:2">Cuéntanos qué quieres construir. Te visitamos, revisamos el alcance y te entregamos una propuesta clara.</p>
-      <ul class="contacto rv" style="--d:3">
-        <li><b>Teléfono</b> <a href="tel:+573112113488">311 211 3488</a></li>
-        <li><b>Correo</b> <a href="mailto:admoninvercol@gmail.com">admoninvercol@gmail.com</a> · <a href="mailto:dtinvercol@gmail.com">dtinvercol@gmail.com</a></li>
-        <li><b>Dirección</b> Calle 23 #12-16, piso 2, Cajicá, Cundinamarca</li>
+      <p class="kicker rv" style="--d:1;margin-top:clamp(12px,2.4vh,22px)">Hablemos de tu obra</p>
+      <h2 class="rv" style="--d:2">Agenda una visita a obra.</h2>
+      <p class="lead rv" style="--d:3">Cuéntanos qué quieres construir. Te visitamos, revisamos el alcance y te entregamos una propuesta clara.</p>
+      <ul class="contacto rv" style="--d:4">
+        <li><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+573112113488">311 211 3488</a></li>
+        <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><a href="mailto:admoninvercol@gmail.com">admoninvercol@gmail.com</a> · <a href="mailto:dtinvercol@gmail.com">dtinvercol@gmail.com</a></span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Calle 23 #12-16, piso 2, Cajicá, Cundinamarca</span></li>
       </ul>
-      <a class="btn rv" style="--d:4" href="mailto:admoninvercol@gmail.com?subject=Visita%20a%20obra">Escríbenos</a>
+      <div class="cta rv" style="--d:5"><a class="btn" href="tel:+573112113488">Llamar ahora</a><a class="btn alt" href="mailto:admoninvercol@gmail.com?subject=Visita%20a%20obra">Escríbenos</a></div>
     </div>
-    <div class="qr rv" style="--d:3"><img src="img/qr.png" alt="Código QR al brochure web de Invercol"><p>Escanea y comparte este brochure</p></div>
+    <div class="qr rv" style="--d:4"><img src="img/qr.png" alt="Código QR al brochure web de Invercol"><p>Escanea y comparte este brochure</p></div>
   </div>
   <p class="nit">Construcciones Invercol S.A.S. · NIT 901.972.917-7</p>
 </section>
@@ -365,7 +375,7 @@ body.lb-open #nav,body.lb-open #dots{visibility:hidden}
   function openLb(card){
     var img=card.querySelector('img'),isObra=card.classList.contains('obra');
     var t=txt(card,'h3').replace(/^\d+\s*/,''),meta='',d='',n='';
-    if(isObra){meta=txt(card,'.lug');d='<p>'+txt(card,'.res')+'</p>';n='Más detalle de esta obra, a solicitud.'}
+    if(isObra){meta=txt(card,'.lug');d='<p>'+txt(card,'.res')+'</p>';n=''}
     else{d='<p>'+txt(card,'.svc-d')+'</p>';var ex=txt(card,'.svc-ex');if(ex)d+='<p><b>'+ex.replace('Ejemplo:','Ejemplo de obra:')+'</b></p>'}
     document.getElementById('lb-t').textContent=t;document.getElementById('lb-m').textContent=meta;
     document.getElementById('lb-d').innerHTML=d;document.getElementById('lb-n').textContent=n;
