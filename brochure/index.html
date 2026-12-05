@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Construcciones Invercol S.A.S. | Brochure comercial</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Construimos con solidez. Obra civil, edificación vertical, vivienda, interventoría y mantenimiento de cubiertas y fachadas en Bogotá y Cundinamarca.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#1B365D;--azul-osc:#122540;--naranja:#E9801B;--gris:#5E5E69;--gris-claro:#D9D9D9;--suave:#F3F3F5;--negro:#0A0A0A;--pad:clamp(16px,4.5vw,64px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--azul-osc)}
+body{font-family:Inter,Arial,sans-serif;color:var(--negro);line-height:1.45;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+#deck{height:100vh;height:100dvh;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scroll-behavior:smooth;overscroll-behavior:contain;outline:none;scrollbar-width:none}
+#deck::-webkit-scrollbar{display:none}
+.slide{position:relative;height:100vh;height:100dvh;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;padding:clamp(56px,9vh,84px) var(--pad) clamp(64px,10vh,84px);background:#fff}
+.slide.band{background:var(--suave)}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gris)}
+h2{font-size:clamp(22px,3.2vw + 1vh,46px);font-weight:800;color:var(--azul);line-height:1.12;margin-top:8px;max-width:22ch}
+h2::after{content:"";display:block;width:60px;height:4px;background:var(--naranja);margin-top:clamp(10px,2vh,18px)}
+.lead{font-size:clamp(15px,1.1vw + .9vh,20px);color:var(--gris);max-width:58ch;margin-top:clamp(10px,2vh,20px)}
+.logo-box{background:#fff;border-radius:10px;padding:10px 14px;display:inline-block}
+.logo-box img{width:clamp(110px,12vw,160px)}
+.btn{display:inline-block;background:var(--naranja);color:var(--negro);font-weight:800;text-decoration:none;padding:14px 26px;border-radius:8px;min-height:44px}
+.pend{background:#FFF4CC;outline:1px dashed #C9A100;padding:0 4px;border-radius:3px;color:var(--negro)}
+.head{flex:none}
+.body{flex:1;min-height:0;display:flex;flex-direction:column;margin-top:clamp(12px,2.6vh,28px)}
+
+/* Animación de entrada: se repite cada vez que llegas a la diapositiva */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0)*90ms)}
+.slide.active .rv{opacity:1;transform:none}
+
+/* 1 Portada */
+.hero{padding:0;justify-content:flex-end;color:#fff;background:var(--azul-osc)}
+.hero .bg{position:absolute;inset:-4%;background:url(img/portada-rubi-xoaka.jpg) center/cover;animation:kb 24s ease-in-out infinite alternate;will-change:transform}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-2%,-1.5%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,37,64,.25) 0%,rgba(18,37,64,.5) 50%,rgba(18,37,64,.9) 100%)}
+.hero .top{position:absolute;z-index:2;top:clamp(16px,3vh,28px);left:var(--pad)}
+.hero .in{position:relative;z-index:2;padding:0 var(--pad) clamp(76px,12vh,100px)}
+.hero .kicker{color:#fff;opacity:.9}
+.hero h1{font-size:clamp(38px,6.2vw + 1vh,80px);font-weight:800;line-height:1.02;margin:12px 0 0;letter-spacing:-.01em}
+.hero h1 span{display:block;width:80px;height:5px;background:var(--naranja);margin-top:clamp(14px,3vh,24px)}
+.hero .promesa{font-size:clamp(17px,1.5vw + 1vh,26px);max-width:34ch;margin-top:clamp(12px,2.4vh,20px)}
+.hero .serv{margin:clamp(10px,2vh,18px) 0 clamp(16px,3vh,28px);font-size:14px;opacity:.92}
+
+/* 2 Quiénes somos */
+.s2{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,56px);align-items:center;flex:1;min-height:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.6vw,20px);margin-top:clamp(14px,3vh,32px)}
+.stat{border-top:4px solid var(--naranja);padding-top:10px}
+.stat b{display:block;font-size:clamp(22px,2.4vw + 1vh,42px);color:var(--azul);font-weight:800;line-height:1;white-space:nowrap}
+.stat small{display:block;color:var(--gris);font-size:clamp(11.5px,.8vw + .5vh,14.5px);margin-top:6px}
+.foto{border-radius:6px;overflow:hidden;height:100%;min-height:0}
+.foto img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 2.2s cubic-bezier(.2,.8,.2,1)}
+.slide.active .foto img{transform:scale(1)}
+
+/* 3 Servicios */
+.svc-sec{background:var(--azul);color:#fff}
+.svc-sec .kicker{color:#C9D1DC}.svc-sec h2{color:#fff;max-width:30ch}
+.svc-grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}
+.svc{position:relative;display:flex;flex-direction:column;min-height:0;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:6px;overflow:hidden}
+.svc::before{content:"";z-index:2;position:absolute;left:0;top:0;height:4px;width:0;background:var(--naranja);transition:width 1s ease;transition-delay:calc(var(--d,0)*90ms + 350ms)}
+.slide.active .svc::before{width:100%}
+.svc-ph{flex:1;min-height:0;overflow:hidden;background:var(--azul-osc);display:flex;align-items:center;justify-content:center;font-size:13px}
+.svc-ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);transition:transform 1.6s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0)*90ms + 200ms)}
+.slide.active .svc-ph img{transform:scale(1)}
+.svc-tx{flex:none;padding:clamp(8px,1.4vh,14px) clamp(10px,1vw,16px) clamp(8px,1.4vh,14px)}
+.svc h3{font-size:clamp(13px,.55vw + .9vh,17px);font-weight:800;line-height:1.2;color:#fff;display:flex;gap:8px;align-items:baseline}
+.svc h3 i{font-style:normal;color:var(--naranja);font-size:1.15em}
+.svc-ex{margin-top:6px;font-size:clamp(11.5px,.4vw + .7vh,14px);color:#DCE2EA;line-height:1.3}
+.svc-ex b{color:#fff;font-weight:600}
+.svc-d{display:none;font-size:13.5px;color:#DCE2EA;margin-top:4px}
+.svc-sec .cierre{flex:none;margin-top:clamp(8px,1.8vh,18px);font-size:clamp(13px,.7vw + .9vh,19px);font-weight:600}
+
+/* 4 Obras */
+.obras{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(8px,1.2vw,18px)}
+.obra{display:flex;flex-direction:column;min-height:0;border:1px solid var(--gris-claro);border-radius:6px;overflow:hidden;background:#fff}
+.obra .ph{flex:1;min-height:0;overflow:hidden}
+.obra .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 1.8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0)*90ms + 150ms)}
+.slide.active .obra .ph img{transform:scale(1)}
+.obra .tx{flex:none;padding:clamp(7px,1.2vh,12px) clamp(10px,1vw,16px) clamp(8px,1.4vh,14px)}
+.obra h3{font-size:clamp(13px,.55vw + .9vh,17px);color:var(--azul);font-weight:800;line-height:1.2}
+.obra .lug{font-size:clamp(11px,.4vw + .6vh,13.5px);color:var(--gris)}
+.obra .res{font-size:clamp(11.5px,.4vw + .7vh,14px);margin-top:3px;line-height:1.3}
+
+/* 5 Por qué */
+.why{flex:1;min-height:0;max-height:min(100%,520px);margin:clamp(14px,3vh,32px) 0 clamp(50px,8vh,80px);align-self:stretch;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:minmax(0,1fr);gap:clamp(12px,1.6vw,24px)}
+.why div{position:relative;overflow:hidden;background:var(--azul);color:#fff;border-radius:16px;padding:clamp(16px,3vh,32px) clamp(14px,1.4vw,24px);display:flex;flex-direction:column;justify-content:flex-end;border-bottom:6px solid var(--naranja);box-shadow:0 14px 30px rgba(27,54,93,.22)}
+.why div::before{content:attr(data-n);position:absolute;top:-.12em;right:.08em;font-size:clamp(90px,16vh,170px);font-weight:900;line-height:1;color:rgba(255,255,255,.07)}
+.why svg{flex:none;width:clamp(36px,7vh,68px);height:clamp(36px,7vh,68px);stroke:var(--naranja);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:auto;padding-bottom:clamp(8px,2vh,24px);box-sizing:content-box}
+.why b{color:#fff;font-size:clamp(20px,1.6vw + 1vh,32px);font-weight:900;line-height:1.1;display:block;margin-bottom:8px}
+.why p{color:#d8e0ec;font-size:clamp(14px,.6vw + .8vh,17px);line-height:1.35}
+.why .on,.why .rv.on{transition-delay:calc(var(--d)*.12s)}
+
+/* 6 Proceso */
+.steps{flex:1;min-height:0;list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;counter-reset:s;position:relative;align-content:center}
+.steps::before{content:"";position:absolute;top:calc(50% - 4.2em);left:24px;right:24px;height:3px;background:var(--naranja);transform-origin:left;transform:scaleX(0);transition:transform 1.4s ease .3s}
+.slide.active .steps::before{transform:scaleX(1)}
+.steps li{position:relative;counter-increment:s;font-size:clamp(14px,.6vw + .8vh,17px)}
+.steps li b{display:block;color:var(--azul);font-weight:800;font-size:clamp(15px,.8vw + .9vh,19px);line-height:1.15;margin-bottom:6px}.steps li span{display:block;color:var(--gris);font-size:clamp(12.5px,.5vw + .7vh,15px);line-height:1.35}
+.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--azul);color:#fff;font-weight:800;font-size:18px;margin-bottom:14px;position:relative;box-shadow:0 0 0 6px #fff}
+
+/* 7 Confianza */
+.clientes{flex:1;min-height:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;align-content:center;gap:clamp(6px,2vh,26px) clamp(20px,4vw,64px)}
+.clientes figure{margin:0;display:flex;align-items:center;justify-content:center;height:clamp(60px,15vh,150px);transform:translateY(var(--y,0)) rotate(var(--r,0deg));transition:transform .3s}
+.clientes img{max-height:100%;width:auto;max-width:clamp(110px,18vw,240px);object-fit:contain}
+.clientes figure:nth-child(1){--y:-14px;--r:-3deg;height:clamp(70px,18vh,170px)}
+.clientes figure:nth-child(2){--y:18px;--r:2deg;height:clamp(40px,10vh,100px)}
+.clientes figure:nth-child(3){--y:-6px;--r:4deg}
+.clientes figure:nth-child(4){--y:22px;--r:-2deg}
+.clientes figure:nth-child(5){--y:-18px;--r:3deg}
+.clientes figure:nth-child(6){--y:8px;--r:-4deg;height:clamp(50px,12vh,120px)}
+.clientes figure:nth-child(7){--y:-10px;--r:2deg;height:clamp(70px,18vh,170px)}
+.copro{flex:none;margin-top:clamp(8px,2vh,22px);color:var(--gris);font-size:clamp(13px,.6vw + .8vh,17px)}
+.copro b{color:var(--azul)}
+
+/* 8 Cierre */
+.final{background:var(--azul);color:#fff}
+.final h2{color:#fff}.final .lead{color:#E6EAF0}
+.s8{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,4vw,56px);align-items:center;flex:1;min-height:0}
+.contacto{list-style:none;margin:clamp(10px,2.4vh,26px) 0 clamp(12px,2.6vh,28px);font-size:clamp(14px,.6vw + .8vh,17px)}
+.contacto li{padding:clamp(4px,1vh,8px) 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.contacto li b{display:inline-block;min-width:92px}
+.contacto a{color:#fff}
+.qr{background:#fff;border-radius:12px;padding:clamp(12px,2vh,22px);text-align:center;color:var(--gris);max-height:100%;display:flex;flex-direction:column;align-items:center;min-height:0}
+.qr img{width:auto;height:auto;max-width:100%;max-height:min(52vh,320px);min-height:0;flex:1 1 auto;object-fit:contain}
+.qr p{flex:none;font-size:13px;margin-top:8px}
+.final .nit{position:absolute;left:var(--pad);bottom:clamp(20px,3.4vh,30px);font-size:12px;color:#C9D1DC}
+
+/* Navegación */
+#nav{position:fixed;right:clamp(12px,2vw,28px);bottom:clamp(12px,2.4vh,26px);z-index:20;display:flex;align-items:center;gap:10px;background:rgba(18,37,64,.88);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 6px 5px 16px;color:#fff;font-size:13px;font-weight:600}
+#nav button{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--azul);font-size:20px;font-weight:800;cursor:pointer;line-height:1}
+#nav button:disabled{opacity:.35;cursor:default}
+#nav button:focus-visible,#deck:focus-visible{outline:3px solid var(--naranja);outline-offset:2px}
+#dots{position:fixed;left:clamp(10px,1.4vw,22px);top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:10px}
+#dots button{width:10px;height:10px;border-radius:50%;border:2px solid var(--naranja);background:transparent;padding:0;cursor:pointer;position:relative}
+#dots button::after{content:"";position:absolute;inset:-9px}
+#dots button.on{background:var(--naranja)}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--naranja);z-index:30;width:12.5%;transition:width .5s ease}
+
+@media (max-width:900px){
+ .s2,.s8{grid-template-columns:1fr;gap:14px;align-content:start}
+ .s2 .foto{height:auto;flex:1;min-height:90px}
+ .s2{grid-template-rows:auto minmax(0,1fr)}
+ .svc-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(4,minmax(0,1fr))}
+ .svc-ex{display:none}
+ .obras{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,minmax(0,1fr))}
+ .obra .res{display:none}
+ .why{grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 70px}
+ .why div{padding:14px 12px;justify-content:center}.why b{font-size:clamp(16px,4.6vw,22px);overflow-wrap:anywhere}.why p{font-size:13.5px}
+ .why svg{display:none}.why div::before{font-size:80px}
+ .steps{grid-template-columns:1fr;gap:0;align-content:space-between}
+ .steps::before{display:none}
+ .steps{padding-bottom:70px}.clientes{gap:4px 22px}.clientes img{max-width:42vw}.clientes figure{height:clamp(46px,10vh,90px)!important}
+ .steps li{display:flex;align-items:center;gap:14px}.steps li span{font-size:12.5px;line-height:1.25}.steps li b{font-size:15px;margin-bottom:2px}
+ .steps li::before{margin:0;flex:0 0 40px;width:40px;height:40px;font-size:16px}
+ .s8{grid-template-rows:auto minmax(0,1fr)}
+ #dots{display:none}
+}
+@media (min-width:901px) and (min-height:780px){.svc-d{display:block}.obra .res{display:block}}
+@media (max-width:900px) and (min-height:760px){.svc-ex{display:block}.obra .res{display:block}}
+@media (max-width:900px){.qr{display:none}.nit{padding-right:110px}}
+@media (max-width:480px){
+ #nav span{display:none}#nav{padding:5px}
+ .stats{gap:8px}.stat b{font-size:clamp(19px,6vw,26px)}
+ .contacto li b{min-width:78px}
+}
+@media (max-height:620px){.hero .serv{display:none}.lead{margin-top:8px}}
+@media (prefers-reduced-motion:reduce){
+ #deck{scroll-behavior:auto}.hero .bg{animation:none}
+ .rv,.foto img,.svc-ph img,.obra .ph img{opacity:1!important;transform:none!important;transition:none!important}
+ .svc::before{width:100%;transition:none}.steps::before{transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<main id="deck" tabindex="0" aria-label="Brochure comercial Invercol. Usa las flechas, desliza o toca los botones para cambiar de diapositiva.">
+
+<!-- 1. Portada -->
+<section class="slide hero active" id="s1" aria-label="Portada">
+  <div class="bg" role="img" aria-label="Cubierta del Conjunto El Rubí Xoaka terminada por Invercol, vista aérea"></div>
+  <div class="top"><span class="logo-box"><img src="img/logo.png" alt="INVERCOL Construcciones"></span></div>
+  <div class="in">
+    <p class="kicker rv">Construcciones Invercol S.A.S.</p>
+    <h1 class="rv" style="--d:1">Construimos<br>con solidez.<span></span></h1>
+    <p class="promesa rv" style="--d:2">Tu obra avanza con control, día a día, hasta la entrega.</p>
+    <p class="serv rv" style="--d:3">Obra civil · Edificación vertical · Vivienda · Interventoría · Cubiertas y fachadas</p>
+    <a class="btn rv" style="--d:4" href="#contacto" data-go="7">Agenda una visita a obra</a>
+  </div>
+</section>
+
+<!-- 2. Quiénes somos -->
+<section class="slide" id="s2" aria-label="Quiénes somos">
+  <div class="head rv"><p class="kicker">Quiénes somos</p><h2>Construimos desde la base.</h2></div>
+  <div class="s2" style="margin-top:clamp(8px,2vh,22px)">
+    <div>
+      <p class="lead rv" style="--d:1;margin-top:0">Nuestro equipo entrega obra en Bogotá y Cundinamarca desde 2013. Construimos cimentación, estructura, obra gris, obra blanca y acabados, y un mismo equipo responde por tu obra de principio a fin. También hacemos la interventoría técnica de obras de terceros.</p>
+      <div class="stats rv" style="--d:2">
+        <div class="stat"><b>+10</b><small>obras entregadas al 100 %</small></div>
+        <div class="stat"><b>+18.000 m²</b><small>construidos</small></div>
+        <div class="stat"><b>20.000 m²</b><small>de capacidad operativa</small></div>
+      </div>
+    </div>
+    <div class="foto rv" style="--d:2"><img src="img/obra-columnas.jpg" alt="Obra de Invercol: estructura y columnas en ejecución"></div>
+  </div>
+</section>
+
+<!-- 3. Qué hacemos -->
+<section class="slide svc-sec" id="s3" aria-label="Qué hacemos">
+  <div class="head rv"><p class="kicker">Qué hacemos</p><h2>Una sola empresa, de la cimentación a los acabados.</h2></div>
+  <div class="body">
+    <div class="svc-grid">
+      <article class="svc rv" style="--d:1"><div class="svc-ph"><img src="img/arkanda.jpg" alt="Proyecto Arkanda, Chía"></div><div class="svc-tx"><h3><i>01</i>Obra civil y edificación vertical</h3><p class="svc-d">Bodegas, locales y edificios multifamiliares.</p><p class="svc-ex">Ejemplo: <b>Proyecto Arkanda</b>, Chía</p></div></article>
+      <article class="svc rv" style="--d:2"><div class="svc-ph"><img src="img/quintas-san-gabriel.jpg" alt="Quintas de San Gabriel, Chinauta"></div><div class="svc-tx"><h3><i>02</i>Vivienda unifamiliar y multifamiliar</h3><p class="svc-d">Desde la cimentación hasta los acabados.</p><p class="svc-ex">Ejemplo: <b>Quintas de San Gabriel</b>, Chinauta</p></div></article>
+      <article class="svc rv" style="--d:3"><div class="svc-ph"><img src="img/castel-del-lago.jpg" alt="Cimentación en Castel del Lago II, Bogotá"></div><div class="svc-tx"><h3><i>03</i>Cimentación y pilotes</h3><p class="svc-d">Superficial y profunda, pilotes y muros de contención.</p><p class="svc-ex">Ejemplo: <b>Castel del Lago II</b>, Bogotá</p></div></article>
+      <article class="svc rv" style="--d:4"><div class="svc-ph"><img src="img/harmonie-redes.jpg" alt="Redes hidráulicas en obra, Harmonie, Chía"></div><div class="svc-tx"><h3><i>04</i>Redes hidráulicas y tanques</h3><p class="svc-d">Suministro de agua y tanques subterráneos.</p><p class="svc-ex">Ejemplo: <b>Harmonie</b>, Chía</p></div></article>
+      <article class="svc rv" style="--d:5"><div class="svc-ph"><span class="pend">Foto por agregar</span></div><div class="svc-tx"><h3><i>05</i>Mampostería estructural</h3><p class="svc-d">Espacios y soporte en un mismo proceso.</p><p class="svc-ex">Ejemplo: <b>Harmonie</b>, Chía</p></div></article>
+      <article class="svc rv" style="--d:6"><div class="svc-ph"><img src="img/portada-rubi-xoaka.jpg" alt="Cubierta del Conjunto El Rubí Xoaka"></div><div class="svc-tx"><h3><i>06</i>Cubiertas y fachadas</h3><p class="svc-d">Mantenimiento preventivo y correctivo.</p><p class="svc-ex">Ejemplo: <b>Conjunto El Rubí Xoaka</b></p></div></article>
+      <article class="svc rv" style="--d:7"><div class="svc-ph"><span class="pend">Foto por agregar</span></div><div class="svc-tx"><h3><i>07</i>Interventoría técnica</h3><p class="svc-d">Controlamos calidad, cantidades, avance y cierre.</p><p class="svc-ex">Ejemplo: <b>Alborada Real 2</b>, Zipaquirá</p></div></article>
+    </div>
+    <p class="cierre rv" style="--d:8">Cuando una sola empresa construye todo, tu obra tiene un solo equipo que responde de principio a fin.</p>
+  </div>
+</section>
+
+<!-- 4. Obras reales -->
+<section class="slide" id="s4" aria-label="Obras">
+  <div class="head rv"><p class="kicker">Obras reales</p><h2>Algunas de nuestras obras.</h2></div>
+  <div class="body">
+    <div class="obras">
+      <article class="obra rv" style="--d:1"><div class="ph"><img src="img/quintas-san-gabriel.jpg" alt="Quintas de San Gabriel"></div><div class="tx"><h3>Quintas de San Gabriel</h3><p class="lug">Chinauta · 2015</p><p class="res">15 casas campestres, 5.800 m², entregado 100 %</p></div></article>
+      <article class="obra rv" style="--d:2"><div class="ph"><img src="img/arkanda.jpg" alt="Proyecto Arkanda"></div><div class="tx"><h3>Proyecto Arkanda</h3><p class="lug">Chía · 2013</p><p class="res">1.940 m², entregado 100 %</p></div></article>
+      <article class="obra rv" style="--d:3"><div class="ph"><img src="img/katary.jpg" alt="Proyecto Katary"></div><div class="tx"><h3>Proyecto Katary</h3><p class="lug">Bogotá, Calle 140 · 2013</p><p class="res">1.698 m², entregado 100 %</p></div></article>
+      <article class="obra rv" style="--d:4"><div class="ph"><img src="img/bodega-industrial.jpg" alt="Bodega industrial en Chía"></div><div class="tx"><h3>Bodega industrial</h3><p class="lug">Chía, Av. Chilacos · 2016</p><p class="res">520 m², entregado 100 %</p></div></article>
+      <article class="obra rv" style="--d:5"><div class="ph"><img src="img/harmonie-redes.jpg" alt="Harmonie, redes hidráulicas en obra"></div><div class="tx"><h3>Harmonie</h3><p class="lug">Chía · 2021</p><p class="res">25 viviendas, 1.895 m² en mampostería estructural</p></div></article>
+      <article class="obra rv" style="--d:6"><div class="ph"><img src="img/castel-del-lago.jpg" alt="Castel del Lago II, cimentación"></div><div class="tx"><h3>Castel del Lago II</h3><p class="lug">Bogotá, noroccidente · 2021</p><p class="res">Cimentación y tanques subterráneos, entregado 100 %</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Por qué Invercol -->
+<section class="slide band" id="s5" aria-label="Por qué Invercol">
+  <div class="head rv"><p class="kicker">Por qué Invercol</p><h2>Sabes qué pasa en tu obra. Decides con tranquilidad.</h2></div>
+  <div class="why">
+    <div class="rv" style="--d:1" data-n="1"><svg viewBox="0 0 48 48"><path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path d="M16 24l6 6 11-12"/></svg><b>Calidad verificada</b><p>Cada material y proceso tiene ficha técnica y análisis interno de calidad.</p></div>
+    <div class="rv" style="--d:2" data-n="2"><svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="8"/><path d="M8 42c1-10 7-15 16-15s15 5 16 15"/><path d="M15 9h18"/></svg><b>Personal autorizado</b><p>Equipo técnico y operativo capacitado y con experiencia en obra.</p></div>
+    <div class="rv" style="--d:3" data-n="3"><svg viewBox="0 0 48 48"><path d="M6 32c0-10 8-18 18-18s18 8 18 18z"/><path d="M4 38h40M24 14V8M17 15l3-6M31 15l-3-6"/></svg><b>Obra segura</b><p>Lineamientos de seguridad y salud en el trabajo durante toda la ejecución.</p></div>
+    <div class="rv" style="--d:4" data-n="4"><svg viewBox="0 0 48 48"><path d="M2 24s8-14 22-14 22 14 22 14-8 14-22 14S2 24 2 24z"/><circle cx="24" cy="24" r="6"/></svg><b>Transparencia</b><p>Recibes el informe diario de obra con fotos y el avance por capítulo.</p></div>
+  </div>
+</section>
+
+<!-- 6. Cómo trabajamos -->
+<section class="slide" id="s6" aria-label="Cómo trabajamos">
+  <div class="head rv"><p class="kicker">Cómo trabajamos</p><h2>Así se ejecuta tu obra, etapa por etapa.</h2></div>
+  <ol class="steps">
+    <li class="rv" style="--d:1"><div><b>Diagnóstico y alcance</b><span>Visita técnica, levantamiento y definición de especificaciones.</span></div></li>
+    <li class="rv" style="--d:2"><div><b>Presupuesto y programación</b><span>Presupuesto por capítulos y actividades, con cronograma de obra.</span></div></li>
+    <li class="rv" style="--d:3"><div><b>Ejecución con supervisión</b><span>Supervisor de obra en campo cada día, según planos y normas aplicables.</span></div></li>
+    <li class="rv" style="--d:4"><div><b>Control de calidad y SST</b><span>Fichas técnicas de materiales, inspecciones por etapa y seguridad y salud en el trabajo.</span></div></li>
+    <li class="rv" style="--d:5"><div><b>Informe diario</b><span>Avance por capítulo con registro fotográfico.</span></div></li>
+    <li class="rv" style="--d:6"><div><b>Entrega y acta</b><span>Recibo a satisfacción y cierre con acta.</span></div></li>
+  </ol>
+</section>
+
+<!-- 7. Confianza -->
+<section class="slide band" id="s7" aria-label="Confianza">
+  <div class="head rv"><p class="kicker">Confianza</p><h2>Empresas que han confiado en nosotros.</h2></div>
+  <div class="body">
+    <div class="clientes rv" style="--d:1"><figure><img src="img/cli-cariatide.png" alt="Cariátide"></figure><figure><img src="img/cli-balgom.png" alt="Balgom Group"></figure><figure><img src="img/cli-cjb.png" alt="Construcciones Jorge Bolívar"></figure><figure><img src="img/cli-herrera.png" alt="Herrera Ingenieros"></figure><figure><img src="img/cli-digitos.png" alt="Dígitos & Diseños"></figure><figure><img src="img/cli-wg.png" alt="WG Ingeniería & Comunicaciones"></figure><figure><img src="img/cli-jcr.png" alt="JCR División Concreto"></figure></div>
+    <p class="copro rv" style="--d:2"><b>Copropiedades atendidas:</b> Conjunto El Rubí Xoaka, Puertas del Sol (Tocancipá), Conjunto Los Ocobos y Conjunto Residencial Alborada Real 2 (Zipaquirá, interventoría).</p>
+  </div>
+</section>
+
+<!-- 8. Cierre -->
+<section class="slide final" id="contacto" aria-label="Contacto">
+  <div class="s8">
+    <div>
+      <span class="logo-box rv"><img src="img/logo.png" alt="INVERCOL Construcciones"></span>
+      <h2 class="rv" style="--d:1;margin-top:clamp(12px,3vh,28px)">Agenda una visita a obra.</h2>
+      <p class="lead rv" style="--d:2">Cuéntanos qué quieres construir. Te visitamos, revisamos el alcance y te entregamos una propuesta clara.</p>
+      <ul class="contacto rv" style="--d:3">
+        <li><b>Teléfono</b> <a href="tel:+573112113488">311 211 3488</a></li>
+        <li><b>Correo</b> <a href="mailto:admoninvercol@gmail.com">admoninvercol@gmail.com</a> · <a href="mailto:dtinvercol@gmail.com">dtinvercol@gmail.com</a></li>
+        <li><b>Dirección</b> Calle 23 #12-16, piso 2, Cajicá, Cundinamarca</li>
+      </ul>
+      <a class="btn rv" style="--d:4" href="mailto:admoninvercol@gmail.com?subject=Visita%20a%20obra">Escríbenos</a>
+    </div>
+    <div class="qr rv" style="--d:3"><img src="img/qr.png" alt="Código QR al brochure web de Invercol"><p>Escanea y comparte este brochure</p></div>
+  </div>
+  <p class="nit">Construcciones Invercol S.A.S. · NIT 901.972.917-7</p>
+</section>
+</main>
+
+<div id="dots"></div>
+<nav id="nav" aria-label="Navegación entre diapositivas">
+  <span id="cnt">1 / 8</span>
+  <button id="prev" aria-label="Diapositiva anterior" disabled>&#8593;</button>
+  <button id="next" aria-label="Diapositiva siguiente">&#8595;</button>
+</nav>
+
+<script>
+(function(){
+  var deck=document.getElementById('deck'),slides=[].slice.call(deck.querySelectorAll('.slide')),n=slides.length,cur=0;
+  var dots=document.getElementById('dots'),cnt=document.getElementById('cnt'),prev=document.getElementById('prev'),next=document.getElementById('next'),bar=document.getElementById('bar');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  slides.forEach(function(s,i){var b=document.createElement('button');b.setAttribute('aria-label','Ir a la diapositiva '+(i+1));b.onclick=function(){go(i)};dots.appendChild(b)});
+  function show(i){
+    cur=i;slides.forEach(function(s,k){s.classList.toggle('active',k===i)});
+    [].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===i)});
+    cnt.textContent=(i+1)+' / '+n;prev.disabled=i===0;next.disabled=i===n-1;bar.style.width=((i+1)/n*100)+'%';
+  }
+  function go(i){i=Math.max(0,Math.min(n-1,i));slides[i].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});show(i)}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.55)show(slides.indexOf(e.target))})},{root:deck,threshold:[.55,.8]});
+  slides.forEach(function(s){io.observe(s)});
+  prev.onclick=function(){go(cur-1)};next.onclick=function(){go(cur+1)};
+  [].forEach.call(document.querySelectorAll('[data-go]'),function(a){a.addEventListener('click',function(e){e.preventDefault();go(+a.getAttribute('data-go'))})});
+  document.addEventListener('keydown',function(e){
+    var k=e.key;if(e.altKey||e.ctrlKey||e.metaKey)return;
+    if(k==='ArrowDown'||k==='ArrowRight'||k==='PageDown'||(k===' '&&!e.shiftKey)){e.preventDefault();go(cur+1)}
+    else if(k==='ArrowUp'||k==='ArrowLeft'||k==='PageUp'||(k===' '&&e.shiftKey)){e.preventDefault();go(cur-1)}
+    else if(k==='Home'){e.preventDefault();go(0)}else if(k==='End'){e.preventDefault();go(n-1)}
+  });
+  show(0);try{deck.focus({preventScroll:true})}catch(_){}
+})();
+</script>
+</body>
+</html>
