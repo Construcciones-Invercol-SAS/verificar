@@ -132,6 +132,30 @@ h2::after{content:"";display:block;width:60px;height:4px;background:var(--naranj
 .qr p{flex:none;font-size:13px;margin-top:8px}
 .final .nit{position:absolute;left:var(--pad);bottom:clamp(20px,3.4vh,30px);font-size:12px;color:#C9D1DC}
 
+
+/* Ventana ampliada */
+.obra,.svc{cursor:pointer}
+.obra:focus-visible,.svc:focus-visible{outline:3px solid var(--naranja);outline-offset:2px}
+.zoomhint{position:absolute;right:8px;top:12px;z-index:3;background:rgba(18,37,64,.8);color:#fff;border-radius:999px;font-size:11px;font-weight:600;padding:3px 9px;pointer-events:none}
+.obra .ph,.svc-ph{position:relative}
+#lb{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:clamp(10px,3vw,32px);background:rgba(10,20,40,.88)}
+#lb.open{display:flex}
+#lb .panel{position:relative;background:#fff;color:var(--negro);border-radius:14px;overflow:hidden;width:min(960px,100%);max-height:calc(100dvh - 24px);display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+#lb .pic{flex:none;background:var(--azul-osc);display:flex;align-items:center;justify-content:center;height:min(52dvh,520px)}
+#lb .pic img{width:100%;height:100%;object-fit:contain}
+#lb .pic.none{display:none}
+#lb .tx{padding:clamp(14px,2.4vh,24px) clamp(16px,2vw,28px) clamp(18px,3vh,28px);overflow:auto;-webkit-overflow-scrolling:touch}
+#lb h3{font-size:clamp(20px,3.6vw,28px);color:var(--azul);font-weight:800;line-height:1.15}
+#lb h3::after{content:"";display:block;width:48px;height:4px;background:var(--naranja);margin:8px 0 10px}
+#lb .meta{color:var(--gris);font-weight:600;font-size:14px;margin-bottom:8px}
+#lb p{font-size:clamp(15px,2vw,17px);color:var(--negro);margin-top:6px}
+#lb .nota{color:var(--gris);font-size:13px;margin-top:12px}
+#lb .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--azul);font-size:26px;font-weight:700;line-height:1;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.35);z-index:2}
+#lb .x:focus-visible{outline:3px solid var(--naranja)}
+body.lb-open #deck{overflow:hidden}
+body.lb-open #nav,body.lb-open #dots{visibility:hidden}
+@media (max-width:900px){#lb .pic{height:min(40dvh,360px)}}
+
 /* Navegación */
 #nav{position:fixed;right:clamp(12px,2vw,28px);bottom:clamp(12px,2.4vh,26px);z-index:20;display:flex;align-items:center;gap:10px;background:rgba(18,37,64,.88);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 6px 5px 16px;color:#fff;font-size:13px;font-weight:600}
 #nav button{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--azul);font-size:20px;font-weight:800;cursor:pointer;line-height:1}
@@ -306,6 +330,14 @@ h2::after{content:"";display:block;width:60px;height:4px;background:var(--naranj
 </section>
 </main>
 
+
+<div id="lb" role="dialog" aria-modal="true" aria-labelledby="lb-t" aria-hidden="true">
+  <div class="panel">
+    <button class="x" id="lb-x" aria-label="Cerrar">&times;</button>
+    <div class="pic" id="lb-pic"><img id="lb-img" alt=""></div>
+    <div class="tx"><h3 id="lb-t"></h3><div class="meta" id="lb-m"></div><div id="lb-d"></div><p class="nota" id="lb-n"></p></div>
+  </div>
+</div>
 <div id="dots"></div>
 <nav id="nav" aria-label="Navegación entre diapositivas">
   <span id="cnt">1 / 8</span>
@@ -330,11 +362,36 @@ h2::after{content:"";display:block;width:60px;height:4px;background:var(--naranj
   prev.onclick=function(){go(cur-1)};next.onclick=function(){go(cur+1)};
   [].forEach.call(document.querySelectorAll('[data-go]'),function(a){a.addEventListener('click',function(e){e.preventDefault();go(+a.getAttribute('data-go'))})});
   document.addEventListener('keydown',function(e){
-    var k=e.key;if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var k=e.key;if(e.altKey||e.ctrlKey||e.metaKey||lb.classList.contains('open'))return;
     if(k==='ArrowDown'||k==='ArrowRight'||k==='PageDown'||(k===' '&&!e.shiftKey)){e.preventDefault();go(cur+1)}
     else if(k==='ArrowUp'||k==='ArrowLeft'||k==='PageUp'||(k===' '&&e.shiftKey)){e.preventDefault();go(cur-1)}
     else if(k==='Home'){e.preventDefault();go(0)}else if(k==='End'){e.preventDefault();go(n-1)}
   });
+
+  /* Ventana ampliada de obras y servicios */
+  var lb=document.getElementById('lb'),lbi=document.getElementById('lb-img'),lbp=document.getElementById('lb-pic'),lastF=null;
+  function txt(el,q){var e=el.querySelector(q);return e?e.textContent.trim():''}
+  function openLb(card){
+    var img=card.querySelector('img'),isObra=card.classList.contains('obra');
+    var t=txt(card,'h3').replace(/^\d+\s*/,''),meta='',d='',n='';
+    if(isObra){meta=txt(card,'.lug');d='<p>'+txt(card,'.res')+'</p>';n='Más detalle de esta obra, a solicitud.'}
+    else{d='<p>'+txt(card,'.svc-d')+'</p>';var ex=txt(card,'.svc-ex');if(ex)d+='<p><b>'+ex.replace('Ejemplo:','Ejemplo de obra:')+'</b></p>'}
+    document.getElementById('lb-t').textContent=t;document.getElementById('lb-m').textContent=meta;
+    document.getElementById('lb-d').innerHTML=d;document.getElementById('lb-n').textContent=n;
+    if(img){lbi.src=img.getAttribute('src');lbi.alt=img.alt;lbp.classList.remove('none')}else{lbp.classList.add('none')}
+    lastF=document.activeElement;lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.classList.add('lb-open');
+    document.getElementById('lb-x').focus({preventScroll:true});
+  }
+  function closeLb(){if(!lb.classList.contains('open'))return;lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.classList.remove('lb-open');if(lastF&&lastF.focus)try{lastF.focus({preventScroll:true})}catch(_){}}
+  [].forEach.call(deck.querySelectorAll('.obra,.svc'),function(c){
+    c.setAttribute('tabindex','0');c.setAttribute('role','button');c.setAttribute('aria-label','Ver detalle: '+txt(c,'h3'));
+    var ph=c.querySelector('.ph,.svc-ph');if(ph){var h=document.createElement('span');h.className='zoomhint';h.textContent='Ver';ph.appendChild(h)}
+    c.addEventListener('click',function(){openLb(c)});
+    c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();openLb(c)}});
+  });
+  document.getElementById('lb-x').onclick=closeLb;
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb()});
   show(0);try{deck.focus({preventScroll:true})}catch(_){}
 })();
 </script>
