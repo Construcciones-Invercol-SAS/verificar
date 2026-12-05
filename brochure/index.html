@@ -385,7 +385,7 @@ body.lb-open #nav,body.lb-open #dots{visibility:hidden}
   function closeLb(){if(!lb.classList.contains('open'))return;lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.classList.remove('lb-open');if(lastF&&lastF.focus)try{lastF.focus({preventScroll:true})}catch(_){}}
   [].forEach.call(deck.querySelectorAll('.obra,.svc'),function(c){
     c.setAttribute('tabindex','0');c.setAttribute('role','button');c.setAttribute('aria-label','Ver detalle: '+txt(c,'h3'));
-    var ph=c.querySelector('.ph,.svc-ph');if(ph){var h=document.createElement('span');h.className='zoomhint';h.textContent='Ver';ph.appendChild(h)}
+    var ph=c.querySelector('.ph,.svc-ph');if(ph&&ph.querySelector('img')){var h=document.createElement('span');h.className='zoomhint';h.textContent='Ver';ph.appendChild(h)}
     c.addEventListener('click',function(){openLb(c)});
     c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();openLb(c)}});
   });
