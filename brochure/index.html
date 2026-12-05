@@ -156,6 +156,13 @@ body.lb-open #deck{overflow:hidden}
 body.lb-open #nav,body.lb-open #dots{visibility:hidden}
 @media (max-width:900px){#lb .pic{height:min(40dvh,360px)}}
 
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(10px,2.2vh,20px)}
+.chips li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:clamp(12.5px,.5vw + .7vh,15px);font-weight:600;color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff}
+.final h2{max-width:20ch}.final .kicker{color:#C9D1DC}
+@media (max-width:900px){.cta .alt{display:none}}
+@media (max-height:720px){.chips{display:none}}
 /* Navegación */
 #nav{position:fixed;right:clamp(12px,2vw,28px);bottom:clamp(12px,2.4vh,26px);z-index:20;display:flex;align-items:center;gap:10px;background:rgba(18,37,64,.88);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 6px 5px 16px;color:#fff;font-size:13px;font-weight:600}
 #nav button{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--azul);font-size:20px;font-weight:800;cursor:pointer;line-height:1}
@@ -165,7 +172,7 @@ body.lb-open #nav,body.lb-open #dots{visibility:hidden}
 #dots button{width:10px;height:10px;border-radius:50%;border:2px solid var(--naranja);background:transparent;padding:0;cursor:pointer;position:relative}
 #dots button::after{content:"";position:absolute;inset:-9px}
 #dots button.on{background:var(--naranja)}
-#bar{position:fixed;top:0;left:0;height:4px;background:var(--naranja);z-index:30;width:12.5%;transition:width .5s ease}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--naranja);z-index:30;width:14.28%;transition:width .5s ease}
 
 @media (max-width:900px){
  .s2,.s8{grid-template-columns:1fr;gap:14px;align-content:start}
@@ -225,7 +232,7 @@ body.lb-open #nav,body.lb-open #dots{visibility:hidden}
     <h1 class="rv" style="--d:1">Construimos<br>con solidez.<span></span></h1>
     <p class="promesa rv" style="--d:2">Tu obra avanza con control, día a día, hasta la entrega.</p>
     <p class="serv rv" style="--d:3">Obra civil · Edificación vertical · Vivienda · Interventoría · Cubiertas y fachadas</p>
-    <a class="btn rv" style="--d:4" href="#contacto" data-go="7">Agenda una visita a obra</a>
+    <a class="btn rv" style="--d:4" href="#contacto" data-go="6">Agenda una visita a obra</a>
   </div>
 </section>
 
@@ -301,30 +308,22 @@ body.lb-open #nav,body.lb-open #dots{visibility:hidden}
   </ol>
 </section>
 
-<!-- 7. Confianza -->
-<section class="slide band" id="s7" aria-label="Confianza">
-  <div class="head rv"><p class="kicker">Confianza</p><h2>Empresas que han confiado en nosotros.</h2></div>
-  <div class="body">
-    <div class="clientes rv" style="--d:1"><figure><img src="img/cli-cariatide.png" alt="Cariátide"></figure><figure><img src="img/cli-balgom.png" alt="Balgom Group"></figure><figure><img src="img/cli-cjb.png" alt="Construcciones Jorge Bolívar"></figure><figure><img src="img/cli-herrera.png" alt="Herrera Ingenieros"></figure><figure><img src="img/cli-digitos.png" alt="Dígitos & Diseños"></figure><figure><img src="img/cli-wg.png" alt="WG Ingeniería & Comunicaciones"></figure><figure><img src="img/cli-jcr.png" alt="JCR División Concreto"></figure></div>
-    <p class="copro rv" style="--d:2"><b>Copropiedades atendidas:</b> Conjunto El Rubí Xoaka, Puertas del Sol (Tocancipá), Conjunto Los Ocobos y Conjunto Residencial Alborada Real 2 (Zipaquirá, interventoría).</p>
-  </div>
-</section>
-
-<!-- 8. Cierre -->
+<!-- 7. Cierre -->
 <section class="slide final" id="contacto" aria-label="Contacto">
   <div class="s8">
     <div>
       <span class="logo-box rv"><img src="img/logo.png" alt="INVERCOL Construcciones"></span>
-      <h2 class="rv" style="--d:1;margin-top:clamp(12px,3vh,28px)">Agenda una visita a obra.</h2>
-      <p class="lead rv" style="--d:2">Cuéntanos qué quieres construir. Te visitamos, revisamos el alcance y te entregamos una propuesta clara.</p>
-      <ul class="contacto rv" style="--d:3">
+      <p class="kicker rv" style="--d:1;margin-top:clamp(12px,2.6vh,24px)">Hablemos de tu obra</p>
+      <h2 class="rv" style="--d:2">Tu obra, con un solo equipo de principio a fin.</h2>
+      <ul class="chips rv" style="--d:3"><li>Supervisor en campo cada día</li><li>Informe diario con fotos</li><li>Entrega con acta</li></ul>
+      <ul class="contacto rv" style="--d:4">
         <li><b>Teléfono</b> <a href="tel:+573112113488">311 211 3488</a></li>
-        <li><b>Correo</b> <a href="mailto:admoninvercol@gmail.com">admoninvercol@gmail.com</a> · <a href="mailto:dtinvercol@gmail.com">dtinvercol@gmail.com</a></li>
+        <li><b>Correo</b> <a href="mailto:admoninvercol@gmail.com">admoninvercol@gmail.com</a></li>
         <li><b>Dirección</b> Calle 23 #12-16, piso 2, Cajicá, Cundinamarca</li>
       </ul>
-      <a class="btn rv" style="--d:4" href="mailto:admoninvercol@gmail.com?subject=Visita%20a%20obra">Escríbenos</a>
+      <div class="cta rv" style="--d:5"><a class="btn" href="tel:+573112113488">Agenda una visita a obra</a><a class="btn alt" href="mailto:admoninvercol@gmail.com?subject=Visita%20a%20obra">Escríbenos</a></div>
     </div>
-    <div class="qr rv" style="--d:3"><img src="img/qr.png" alt="Código QR al brochure web de Invercol"><p>Escanea y comparte este brochure</p></div>
+    <div class="qr rv" style="--d:4"><img src="img/qr.png" alt="Código QR al brochure web de Invercol"><p>Escanea y comparte este brochure</p></div>
   </div>
   <p class="nit">Construcciones Invercol S.A.S. · NIT 901.972.917-7</p>
 </section>
@@ -340,7 +339,7 @@ body.lb-open #nav,body.lb-open #dots{visibility:hidden}
 </div>
 <div id="dots"></div>
 <nav id="nav" aria-label="Navegación entre diapositivas">
-  <span id="cnt">1 / 8</span>
+  <span id="cnt">1 / 7</span>
   <button id="prev" aria-label="Diapositiva anterior" disabled>&#8593;</button>
   <button id="next" aria-label="Diapositiva siguiente">&#8595;</button>
 </nav>
